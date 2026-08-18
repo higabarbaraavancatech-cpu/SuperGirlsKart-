@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperGirlsKart 3D - Cyberpunk Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- HUD / Interface Neon -->
+    <div id="hud">
+        <div class="top-bar">
+            <div class="header-left">
+                <div class="title-card">SUPER GIRLS KART</div>
+                <div class="credits-badge">Feito por <b>Barbara Higa</b> & <b>Jullia Magalhães</b></div>
+            </div>
+            
+            <div class="item-container">
+                <span class="item-label">ITEM</span>
+                <div id="item-box" class="item-box">?</div>
+            </div>
+
+            <div class="lap-counter">VOLTA <span id="lap">1</span>/3</div>
+        </div>
+
+        <div class="leaderboard">
+            <h3>POSIÇÕES</h3>
+            <ol id="positions-list"></ol>
+        </div>
+
+        <div class="speedometer-container">
+            <div id="speed" class="speed-val">0</div>
+            <div class="speed-unit">KM/H</div>
+        </div>
+
+        <div class="controls-info">
+            <span><b>W/A/S/D</b> ou <b>Setas</b>: Dirigir</span> | 
+            <span><b>ESPAÇO</b>: Drift</span> | 
+            <span><b>E</b>: Usar Item</span>
+        </div>
+    </div>
+
+    <!-- Modal de Vitória / Fim de Prova -->
+    <div id="game-over-modal" class="modal hidden">
+        <div class="modal-content">
+            <h1 id="winner-text">FIM DE PROVA!</h1>
+            <p id="winner-subtext"></p>
+            <div class="modal-credits">
+                Desenvolvido por <span>Barbara Higa</span> & <span>Jullia Magalhães</span>
+            </div>
+            <button id="restart-btn" onclick="location.reload()">JOGAR NOVAMENTE</button>
+        </div>
+    </div>
+
+    <div id="game-container"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
